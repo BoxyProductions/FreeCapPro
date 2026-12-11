@@ -51,7 +51,7 @@ To get the cleanest, most accurate skeletal tracking from your phone recordings:
 
 🛠️ Tech Stack
 
-• Desktop Shell: Electron (Chromium + Node.js)
+• Desktop Shell: Electron 
 • Pose Estimation: MediaPipe Pose (33-Landmark 3D Skeletal Inference)
 • 3D Viewport & Rigging: HTML5 Canvas / WebGL 3D Pipeline
 • Animation Exporter: Native Unity Humanoid Muscle .anim Serializer (unity-exporter.js)
